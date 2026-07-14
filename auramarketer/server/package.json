@@ -1,0 +1,14 @@
+{
+  "name": "astronexo-auramarketer-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "login": "node send_dms.js --login",
+    "dry": "node send_dms.js --dry 5",
+    "send": "node send_dms.js"
+  },
+  "dependencies": {
+    "playwright": "^1.45.0"
+  }
+}

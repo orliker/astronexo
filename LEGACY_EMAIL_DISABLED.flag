@@ -1,0 +1,1 @@
+Legacy cold-email senders are retired. Only SISTEMA_CIERRE/enviar_email_directo.py may send.

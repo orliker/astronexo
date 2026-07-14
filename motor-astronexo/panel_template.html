@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AstroNexo · Centro de Captación</title>
+<style>
+  :root{
+    --bg:#050816; --bg2:#0b1026; --card:#0f1530; --line:#1e2748;
+    --txt:#e8ecf8; --mut:#8b96b8; --acc:#6c7bff; --acc2:#27c498;
+    --hot:#ff5d73; --warm:#f5a524; --cold:#5a6896;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 70% -10%, #141c44 0%, var(--bg) 55%);
+    color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;padding-bottom:80px}
+  a{color:inherit}
+  header{padding:22px 28px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;
+    position:sticky;top:0;background:rgba(5,8,22,.86);backdrop-filter:blur(10px);z-index:20}
+  .logo{font-weight:800;letter-spacing:.5px;font-size:18px}
+  .logo span{color:var(--acc)}
+  .sub{color:var(--mut);font-size:13px}
+  .wrap{max-width:1180px;margin:0 auto;padding:24px 20px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .stat b{display:block;font-size:28px;line-height:1}
+  .stat small{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;align-items:center}
+  input,select{background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:10px;
+    padding:10px 12px;font-size:14px;outline:none}
+  input:focus,select:focus{border-color:var(--acc)}
+  .search{flex:1;min-width:200px}
+  .chipline{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+  .tab{background:var(--bg2);border:1px solid var(--line);color:var(--mut);border-radius:999px;
+    padding:8px 16px;font-size:13px;cursor:pointer;user-select:none}
+  .tab.active{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+  .lead{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+  .lead.done{opacity:.5}
+  .lhead{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .lname{font-size:18px;font-weight:700}
+  .meta{color:var(--mut);font-size:13px;margin-top:2px}
+  .score{margin-left:auto;text-align:center;min-width:62px}
+  .score b{font-size:22px;display:block;line-height:1}
+  .badge{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;
+    padding:3px 9px;border-radius:999px}
+  .b-caliente{background:rgba(255,93,115,.16);color:var(--hot)}
+  .b-templado{background:rgba(245,165,36,.16);color:var(--warm)}
+  .b-frio{background:rgba(90,104,150,.18);color:var(--cold)}
+  .chips{margin:10px 0 6px;display:flex;gap:6px;flex-wrap:wrap}
+  .chip{font-size:11px;color:var(--mut);background:var(--bg2);border:1px solid var(--line);
+    padding:3px 8px;border-radius:6px}
+  textarea{width:100%;background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:10px;
+    padding:11px 12px;font-size:14px;line-height:1.5;resize:vertical;min-height:84px;font-family:inherit;margin-top:8px}
+  .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+  .btn{border:none;border-radius:10px;padding:10px 15px;font-size:13px;font-weight:600;cursor:pointer;
+    display:inline-flex;align-items:center;gap:7px}
+  .btn-wa{background:#25d366;color:#04240f}
+  .btn-mail{background:var(--bg2);color:var(--txt);border:1px solid var(--line)}
+  .btn-copy{background:var(--bg2);color:var(--txt);border:1px solid var(--line)}
+  .btn-ghost{background:transparent;color:var(--mut);border:1px solid var(--line)}
+  .statusrow{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
+  .sbtn{background:var(--bg2);border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:7px 12px;
+    font-size:12px;cursor:pointer}
+  .sbtn.on{background:var(--acc2);border-color:var(--acc2);color:#04240f;font-weight:700}
+  .sbtn.on.desc{background:var(--hot);border-color:var(--hot);color:#fff}
+  .note{margin-top:10px}
+  .empty{text-align:center;color:var(--mut);padding:60px 20px}
+  .foot{position:fixed;bottom:0;left:0;right:0;background:rgba(5,8,22,.94);border-top:1px solid var(--line);
+    padding:12px 20px;display:flex;gap:12px;align-items:center;justify-content:center;font-size:13px;color:var(--mut)}
+  .foot button{background:var(--acc);border:none;color:#fff;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer}
+  @media(max-width:680px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Astro<span>Nexo</span> · Motor</div>
+  <div class="sub">Centro de captación de clientes — local y privado</div>
+</header>
+
+<div class="wrap">
+  <div class="stats" id="stats"></div>
+
+  <div class="toolbar">
+    <input class="search" id="q" placeholder="Buscar por nombre, nicho o ciudad..." />
+    <select id="fnicho"><option value="">Todos los nichos</option></select>
+    <select id="sort">
+      <option value="score">Ordenar: mejor score</option>
+      <option value="nombre">Ordenar: nombre</option>
+    </select>
+  </div>
+
+  <div class="chipline" id="tabs">
+    <div class="tab active" data-f="todos">Todos</div>
+    <div class="tab" data-f="pendiente">Pendientes</div>
+    <div class="tab" data-f="contactado">Contactados</div>
+    <div class="tab" data-f="interesado">Interesados</div>
+    <div class="tab" data-f="cliente">Clientes</div>
+    <div class="tab" data-f="descartado">Descartados</div>
+  </div>
+
+  <div id="list"></div>
+</div>
+
+<div class="foot">
+  <span id="progress"></span>
+  <button onclick="exportar()">Exportar CSV</button>
+  <button onclick="exportarInteresados()" style="background:var(--acc2);color:#04240f">Exportar interesados</button>
+</div>
+
+<script>
+const LEADS = __LEADS_JSON__;
+const META = __META_JSON__;
+const KEY = "astronexo_estado_v1";
+let estado = JSON.parse(localStorage.getItem(KEY) || "{}");
+let filtroTab = "todos";
+
+function guardar(){ localStorage.setItem(KEY, JSON.stringify(estado)); }
+function st(id){ return estado[id] || {status:"pendiente", nota:"", msg:null}; }
+function setSt(id, patch){ estado[id] = Object.assign(st(id), patch); guardar(); render(); }
+
+function waLink(tel, msg){ return "https://wa.me/"+tel+"?text="+encodeURIComponent(msg); }
+function esc(s){ return (s||"").replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function statsHTML(){
+  const arr = Object.values(estado);
+  const cont = arr.filter(x=>["contactado","interesado","cliente"].includes(x.status)).length;
+  const inter = arr.filter(x=>["interesado","cliente"].includes(x.status)).length;
+  return `
+   <div class="stat"><b>${META.total}</b><small>Leads totales</small></div>
+   <div class="stat"><b style="color:var(--hot)">${META.calientes}</b><small>Calientes</small></div>
+   <div class="stat"><b style="color:var(--acc)">${cont}</b><small>Contactados</small></div>
+   <div class="stat"><b style="color:var(--acc2)">${inter}</b><small>Interesados</small></div>`;
+}
+
+function nichos(){
+  const set = [...new Set(LEADS.map(l=>l.nicho))].sort();
+  const sel = document.getElementById("fnicho");
+  set.forEach(n=>{ const o=document.createElement("option"); o.value=n; o.textContent=n.replace(/_/g," "); sel.appendChild(o); });
+}
+
+function filtrar(){
+  const q = document.getElementById("q").value.toLowerCase();
+  const fn = document.getElementById("fnicho").value;
+  const sort = document.getElementById("sort").value;
+  let arr = LEADS.filter(l=>{
+    const s = st(l.id).status;
+    if(filtroTab!=="todos" && s!==filtroTab) return false;
+    if(fn && l.nicho!==fn) return false;
+    if(q && !(l.nombre.toLowerCase().includes(q)||l.nicho.includes(q)||(l.ciudad||"").toLowerCase().includes(q))) return false;
+    return true;
+  });
+  if(sort==="nombre") arr.sort((a,b)=>a.nombre.localeCompare(b.nombre));
+  else arr.sort((a,b)=>b.score-a.score);
+  return arr;
+}
+
+function leadHTML(l){
+  const s = st(l.id);
+  const msg = s.msg!==null && s.msg!==undefined ? s.msg : l.mensaje;
+  const done = ["cliente","descartado"].includes(s.status);
+  const chips = (l.motivos||[]).slice(0,3).map(m=>`<span class="chip">${esc(m)}</span>`).join("");
+  const mail = l.email ? `<a class="btn btn-mail" href="mailto:${l.email}?subject=${encodeURIComponent(l.email_asunto)}&body=${encodeURIComponent(l.email_cuerpo)}">Email</a>` : "";
+  const tel = l.tiene_tel ? l.telefono : "";
+  return `
+  <div class="lead ${done?'done':''}">
+    <div class="lhead">
+      <div>
+        <div class="lname">${esc(l.nombre)}</div>
+        <div class="meta">${esc(l.nicho.replace(/_/g," "))} · ${esc(l.ciudad||"")} ${tel?(" · +"+tel):" · sin teléfono"} ${l.tiene_social?" · en redes":""}</div>
+      </div>
+      <div class="score">
+        <b>${l.score}</b>
+        <span class="badge b-${l.tier}">${l.tier}</span>
+      </div>
+    </div>
+    <div class="chips">${chips}</div>
+    <textarea id="ta-${l.id.replace(/\W/g,'')}" oninput="editMsg('${l.id}', this.value)">${esc(msg)}</textarea>
+    <div class="actions">
+      ${tel?`<a class="btn btn-wa" target="_blank" href="${waLink(tel,msg)}" onclick="marcarContactado('${l.id}')">Abrir WhatsApp</a>`:`<span class="meta">Sin WhatsApp — usa email o búscalo</span>`}
+      ${mail}
+      <button class="btn btn-copy" onclick="copiar('${l.id}')">Copiar mensaje</button>
+      <button class="btn btn-ghost" onclick="verSeguimiento('${l.id}')">Ver seguimiento</button>
+    </div>
+    <div class="statusrow">
+      <button class="sbtn ${s.status==='contactado'?'on':''}" onclick="setSt('${l.id}',{status:'contactado'})">Contactado</button>
+      <button class="sbtn ${s.status==='interesado'?'on':''}" onclick="setSt('${l.id}',{status:'interesado'})">Respondió / Interesado</button>
+      <button class="sbtn ${s.status==='cliente'?'on':''}" onclick="setSt('${l.id}',{status:'cliente'})">Cerrado / Cliente</button>
+      <button class="sbtn desc ${s.status==='descartado'?'on desc':''}" onclick="setSt('${l.id}',{status:'descartado'})">Descartar</button>
+    </div>
+    <input class="note" style="width:100%" placeholder="Nota (ej: pidió precio, llamar el lunes...)" value="${esc(s.nota||'')}" onchange="setSt('${l.id}',{nota:this.value})" />
+  </div>`;
+}
+
+function render(){
+  document.getElementById("stats").innerHTML = statsHTML();
+  const arr = filtrar();
+  const list = document.getElementById("list");
+  list.innerHTML = arr.length ? arr.map(leadHTML).join("") : `<div class="empty">No hay leads en esta vista.</div>`;
+  const cont = Object.values(estado).filter(x=>["contactado","interesado","cliente"].includes(x.status)).length;
+  document.getElementById("progress").textContent = `${cont} contactados de ${META.total} · objetivo de hoy: 25 mensajes`;
+}
+
+function editMsg(id,val){ const s=st(id); s.msg=val; estado[id]=s; guardar(); }
+function marcarContactado(id){ const s=st(id); if(s.status==="pendiente"){ s.status="contactado"; estado[id]=s; guardar(); setTimeout(render,400);} }
+function copiar(id){
+  const l = LEADS.find(x=>x.id===id); const s=st(id);
+  const msg = s.msg!==null&&s.msg!==undefined?s.msg:l.mensaje;
+  navigator.clipboard.writeText(msg);
+}
+function verSeguimiento(id){ const l=LEADS.find(x=>x.id===id); alert("MENSAJE DE SEGUIMIENTO (si no responde en 2-3 días):\n\n"+l.seguimiento); }
+
+function exportar(){
+  const rows=[["nombre","nicho","ciudad","telefono","score","tier","estado","nota"]];
+  LEADS.forEach(l=>{const s=st(l.id); rows.push([l.nombre,l.nicho,l.ciudad||"",l.telefono||"",l.score,l.tier,s.status,(s.nota||"").replace(/[\n;,]/g," ")]);});
+  bajarCSV(rows,"leads_astronexo.csv");
+}
+function exportarInteresados(){
+  const rows=[["nombre","nicho","ciudad","telefono","estado","nota"]];
+  LEADS.filter(l=>["interesado","cliente"].includes(st(l.id).status)).forEach(l=>{const s=st(l.id);
+    rows.push([l.nombre,l.nicho,l.ciudad||"",l.telefono||"",s.status,(s.nota||"").replace(/[\n;,]/g," ")]);});
+  if(rows.length===1){alert("Aún no has marcado ningún interesado.");return;}
+  bajarCSV(rows,"interesados_astronexo.csv");
+}
+function bajarCSV(rows,nombre){
+  const csv = rows.map(r=>r.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(",")).join("\n");
+  const blob=new Blob(["﻿"+csv],{type:"text/csv;charset=utf-8"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=nombre; a.click();
+}
+
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("fnicho").addEventListener("change",render);
+document.getElementById("sort").addEventListener("change",render);
+document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));
+  t.classList.add("active"); filtroTab=t.dataset.f; render();
+}));
+
+nichos();
+render();
+</script>
+</body>
+</html>

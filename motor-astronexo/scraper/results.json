@@ -1,0 +1,27 @@
+[
+  {
+    "name": "The Spinnaker - Sausalito",
+    "phone": "N/A",
+    "address": "N/A, N/A"
+  },
+  {
+    "name": "Little Joe's Pizza",
+    "phone": "(415) 333-3684",
+    "address": "5006 Mission St, San Francisco, CA 94112"
+  },
+  {
+    "name": "Scoma's Restaurant",
+    "phone": "(415) 800-1901",
+    "address": "1965 Al Scoma Way, San Francisco, CA 94133"
+  },
+  {
+    "name": "E Tutto Qua",
+    "phone": "(415) 989-1002",
+    "address": "270 Columbus Ave, San Francisco, CA 94133"
+  },
+  {
+    "name": "Lou's Pier 47 Restaurant",
+    "phone": "(415) 771-5687",
+    "address": "300 Jefferson St, San Francisco, CA 94133"
+  }
+]

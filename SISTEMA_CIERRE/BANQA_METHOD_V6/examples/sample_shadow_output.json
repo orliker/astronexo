@@ -1,0 +1,22 @@
+{
+  "mode": "shadow",
+  "summary": {
+    "ENVIAR_HOY": 1,
+    "GUARDAR": 0,
+    "DESCARTAR": 0
+  },
+  "result": {
+    "company_name": "Casa Horizonte",
+    "banqa_fit_score": 82,
+    "state": "ENVIAR_HOY",
+    "preview_candidate": true,
+    "suggested_channel": "email",
+    "outreach_angle": "premium_visual_and_web_gap",
+    "personalization_evidence": "La web presenta tienda, interiorismo y proyectos como líneas de negocio.",
+    "drafts": {
+      "email": "Email consultivo de 70–120 palabras.",
+      "whatsapp": "WhatsApp de máximo 300 caracteres.",
+      "instagram": "DM visual de 180–320 caracteres."
+    }
+  }
+}

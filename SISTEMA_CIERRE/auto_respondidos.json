@@ -1,0 +1,48 @@
+{
+  "contacto@ejemplo.com": {
+    "estado": "AVISADO",
+    "vueltas": 1,
+    "fecha": "2026-06-23T09:35:08.536756"
+  },
+  "contacto@ejemplo.com": {
+    "estado": "AVISADO",
+    "vueltas": 1,
+    "fecha": "2026-06-24T09:35:11.110838"
+  },
+  "contacto@ejemplo.com": {
+    "estado": "AVISADO",
+    "vueltas": 1,
+    "response_reason": "sin_motivo_claro",
+    "fecha": "2026-06-30T09:35:13.037527"
+  },
+  "contacto@ejemplo.com": {
+    "estado": "AVISADO",
+    "vueltas": 1,
+    "response_reason": "sin_motivo_claro",
+    "fecha": "2026-07-01T09:35:14.566028"
+  },
+  "contacto@ejemplo.com": {
+    "estado": "AVISADO",
+    "vueltas": 1,
+    "response_reason": "sin_motivo_claro",
+    "fecha": "2026-07-04T13:05:11.228036"
+  },
+  "contacto@ejemplo.com": {
+    "estado": "AVISADO",
+    "vueltas": 1,
+    "response_reason": "pide_info",
+    "fecha": "2026-07-05T14:35:13.265141"
+  },
+  "contacto@ejemplo.com": {
+    "estado": "AVISADO",
+    "vueltas": 1,
+    "response_reason": "pide_info",
+    "fecha": "2026-07-06T13:35:21.191747"
+  },
+  "contacto@ejemplo.com": {
+    "estado": "AVISADO",
+    "vueltas": 1,
+    "response_reason": "sin_motivo_claro",
+    "fecha": "2026-07-06T13:35:37.183962"
+  }
+}

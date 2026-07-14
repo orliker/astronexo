@@ -1,0 +1,14 @@
+{
+  "acciones": [
+    {
+      "tipo": "perfil",
+      "texto": "Bio actualizada en @astronexostudio (nueva propuesta de valor + CTA de auditoría gratis). Score del perfil: 45/100 -> plan en marcha.",
+      "fecha": "2026-06-15T10:38:16.853947"
+    },
+    {
+      "tipo": "perfil",
+      "texto": "Perfil actualizado: nombre -> \"AstroNexo Studio · Webs para negocios\" + bio nueva (tildes y emojis correctos). Guardado OK, en segundo plano.",
+      "fecha": "2026-06-15T10:50:00.969841"
+    }
+  ]
+}

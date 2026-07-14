@@ -1,0 +1,45 @@
+# --- NUNCA subir ---
+.env
+.env.*
+!.env.example
+*.env
+secreto.py
+*.pem
+*.key
+
+# sesiones de navegador (WhatsApp/Instagram logueados)
+.wwebjs_auth*/
+.wwebjs_cache*/
+.wa_perfil/
+user_data*/
+*.session
+cookies*.json
+storage_state*.json
+
+# datos personales de leads (RGPD)
+leads*.json
+cola_leads*.json
+contactos*.json
+campana*.json
+historial_ids*.json
+sent_dms.json
+tandas/
+data/
+*.csv
+*.db
+*.sqlite*
+
+# build
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+dist/
+build/
+target/
+.next/
+.gradle/
+*.log
+*.exe
+*.apk

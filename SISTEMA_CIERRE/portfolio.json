@@ -1,0 +1,12 @@
+{
+  "_nota": "Ejemplos REALES de tu trabajo (prueba social). Todos verificados vivos (HTTP 200) el 2026-06-18. El bot elige el más cercano al sector del lead. EDITA libremente. Si consigues una preview de RESTAURANTE (tu target principal), añádela arriba del todo: sería la más potente.",
+  "ejemplos": [
+    {"sectores": ["restaurante","bar","cafe","cafeteria","hosteleria","cocteleria"], "url": "https://steam-city-voyager-preview.vercel.app", "desc": "web inmersiva para hostelería/coctelería"},
+    {"sectores": ["tienda","ecommerce","retail","mueble","decoracion"], "url": "https://banqa.vercel.app", "desc": "tienda premium de muebles e interiorismo"},
+    {"sectores": ["reforma","remodelacion","obras","construccion","albanil"], "url": "https://help-obras-preview.vercel.app", "desc": "construcción y remodelaciones"},
+    {"sectores": ["limpieza","servicios","mantenimiento"], "url": "https://brightinfinity.vercel.app", "desc": "empresa de limpieza profesional"},
+    {"sectores": ["inmobiliaria","inmobil","fincas"], "url": "https://welcome-madrid-preview.vercel.app", "desc": "inmobiliaria"},
+    {"sectores": ["agencia","marketing","consultora"], "url": "https://skala-preview.vercel.app", "desc": "agencia de marketing"}
+  ],
+  "default": "https://banqa.vercel.app"
+}

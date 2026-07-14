@@ -1,0 +1,17 @@
+[
+  {
+    "username": "elgardenbarcelona",
+    "message": "Hola, El Garden Barcelona. Soy Alex, de AstroNexo Studio. Me detuve en vuestro negocio porque hay una idea bastante concreta que podría encajar. Una landing local sencilla podría convertir mejor la visibilidad que ya tenéis en consultas reales. Antes de hablar de contratar nada, puedo preparar una versión corta aplicada a El Garden Barcelona. ¿Queréis que os enseñe esa muestra?",
+    "message_engine": "fallback:composed-v1"
+  },
+  {
+    "username": "hairxgraceg",
+    "message": "Buenas, equipo de Hair by Grace. Soy Alex, de AstroNexo Studio. Al revisar vuestra presencia digital pensé en un cambio pequeño, pero útil para el cliente. Un flujo entre WhatsApp e Instagram podría responder la primera consulta, filtrar cada caso y pasar al equipo conversaciones más claras. Si os sirve, preparo un ejemplo visual propio para que decidáis viendo algo real. ¿Os gustaría verla?",
+    "message_engine": "fallback:composed-v1"
+  },
+  {
+    "username": "snipitshouston",
+    "message": "Hi Snip-its Houston,\nAlex here from AstroNexo Studio. I noticed you're quite active on Instagram, which is great for visibility. However, I didn't see an obvious online booking option on your official site.\nThis often means handling enquiries and appointments manually through DMs or WhatsApp, which can be a real drain on time and potentially lead to missed bookings.\nWe can streamline this for you. I could put together a quick preview of how we'd automate your Instagram and WhatsApp to manage bookings and enquiries, tailored specifically for Snip-its.\nWould you be open to seeing that?",
+    "message_engine": "gemini:gemini-2.5-flash"
+  }
+]

@@ -1,0 +1,28 @@
+# Motor AstroNexo - dependencias
+# Instalar:  pip install -r requirements.txt
+
+# Credenciales (.env) - soporta comillas y '=' en valores
+python-dotenv>=1.0
+
+# Scraping indetectable de webs (verificacion anti-bot de sitios de leads)
+scrapling>=0.4
+
+# Busqueda de webs oficiales y leads (el codigo importa `from ddgs import DDGS`;
+# el paquete viejo duckduckgo-search quedo deprecado y NO provee ese modulo)
+ddgs>=9.0
+
+# Envio de WhatsApp asistido (humanizado)
+pywhatkit>=5.4
+
+# Automatizacion de UI para WhatsApp Web
+
+# HTTP (usado por algunas libs; el fetching base usa urllib de stdlib)
+requests>=2.31
+
+# Verificacion de buzon de correo (resolver MX para validar que el email vive)
+dnspython>=2.4
+
+# --- NOTA ---
+# El email (SMTP/IMAP) y el fetching de OSM usan SOLO la libreria estandar.
+# Instagram esta FUERA de scope; selenium/webdriver-manager no son necesarios
+# para el flujo email+whatsapp.

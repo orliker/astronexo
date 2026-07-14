@@ -1,0 +1,49 @@
+# ====================================================================
+#  AstroNexo Motor - .gitignore
+#  NUNCA subir credenciales, perfiles de navegador ni datos de leads.
+# ====================================================================
+
+# --- CREDENCIALES (critico: nunca a git) ---
+secreto.env
+*.env
+!secreto.env.example
+
+# --- Perfil de navegador (cookies, sesiones, contrasenas guardadas) ---
+Perfil_Bot/
+Perfil_*/
+
+# --- Datos de leads y campana (privados / RGPD) ---
+leads.json
+leads_raw.json
+historial_ids.json
+campana.json
+campana_BACKUP_*.json
+ciudades_cooldown.json
+cola_leads.json
+contactos.json
+bandeja.html
+panel.html
+REPORTE_TRABAJADOR.md
+simulacion_resultado.md
+
+# --- Logs y temporales ---
+motor.log
+motor.log.*
+*.tmp
+
+# --- Capturas de error ---
+*.png
+
+# --- Fotos para Instagram ---
+fotos_instagram/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db

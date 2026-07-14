@@ -1,0 +1,62 @@
+[
+  {
+    "nombre": "Zagarino",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": true,
+    "chatId": "278279957295168@lid"
+  },
+  {
+    "nombre": "Lisbonita",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": true,
+    "chatId": "60945619497054@lid"
+  },
+  {
+    "nombre": "Adega dos Arcos - cova funda",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": false,
+    "chatId": null
+  },
+  {
+    "nombre": "Doce Lindo",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": true,
+    "chatId": "201648882319533@lid"
+  },
+  {
+    "nombre": "O Cocas",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": false,
+    "chatId": null
+  },
+  {
+    "nombre": "Restaurante O Canto da Marina",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": true,
+    "chatId": "231391396671610@lid"
+  },
+  {
+    "nombre": "Sunbird Cafe",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": false,
+    "chatId": null
+  },
+  {
+    "nombre": "Casa de Angola",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": true,
+    "chatId": "35223194587256@lid"
+  },
+  {
+    "nombre": "Franguinho D'Tav",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": true,
+    "chatId": "217097728721012@lid"
+  },
+  {
+    "nombre": "Sushi do Bairro",
+    "telefono": "+351900000000",
+    "tiene_whatsapp": false,
+    "chatId": null
+  }
+]

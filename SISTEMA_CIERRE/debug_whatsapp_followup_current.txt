@@ -1,0 +1,23 @@
+URL: https://web.whatsapp.com/
+
+CAJA_ENCONTRADA: False
+
+Descarga WhatsApp para Windows
+Obtén funciones adicionales, como llamadas y videollamadas, compartir pantalla y más.
+Descargar
+Escanea para iniciar sesión
+Vincular con el número de teléfono
+1
+Escanea el código QR con la cámara del teléfono.
+2
+Toca el enlace para abrir WhatsApp 
+.
+3
+Vuelve a escanear el código QR para vincular tu cuenta.
+¿Necesitas ayuda?
+Mantener la sesión iniciada en este navegador
+Iniciar sesión con número de teléfono
+¿No tienes una cuenta de WhatsApp?
+Primeros pasos
+Tus mensajes personales están cifrados de extremo a extremo.
+Condiciones y Política de privacidad
